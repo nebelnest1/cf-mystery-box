@@ -1,0 +1,232 @@
+<!doctype html>
+<html data-version="0.0.126" data-landing-name="mystery-box" data-env="production-archive">
+
+<head>
+    <script>      
+            
+    var APP_CONFIG = {
+        "domain": "https://jup9.com",
+        "mainExit_currentTab_zoneId": 10485025,
+        "mainExit_newTab_zoneId": 10485024,
+        "reverse_zoneId": 10485023,
+        "autoexit_zoneId": 10485028,
+        "autoexit_timeToRedirect": 90,
+        "back_zoneId": 10485029,
+        "back_count": 10,
+        "tabUnderClick_zoneId": 10485031,
+        "ageExit_currentTab_zoneId": 10485027,
+        "ageExit_newTab_zoneId": 10485026,
+        "prizeName": "Mystery box",
+        "prizeImg": "mystery_box"
+    };
+</script>    
+    <script>"use strict";(()=>{var g=()=>{let t=new Date,r=t.getUTCFullYear(),s=String(t.getUTCMonth()+1).padStart(2,"0"),n=String(t.getUTCDate()).padStart(2,"0"),o=String(t.getUTCHours()).padStart(2,"0"),a=String(t.getUTCMinutes()).padStart(2,"0"),c=String(t.getUTCSeconds()).padStart(2,"0"),_=String(t.getUTCMilliseconds()*1e3).padStart(6,"0");return`${r}-${s}-${n} ${o}:${a}:${c}.${_} +00:00`};function d({url:t,data:r}){var n;return((n=window==null?void 0:window.navigator)==null?void 0:n.sendBeacon(t.toString(),r?JSON.stringify(r):void 0))?Promise.resolve():Promise.reject(new Error("sendBeacon failed"))}var e=new URL(window.location.href),b,v,h,p,E,T,P,y,N,w,R,f,O,D,S,x,z,C,Y,i={pz:(b=e.searchParams.get("pz"))!=null?b:"",tb:(v=e.searchParams.get("tb"))!=null?v:"",tb_reverse:(h=e.searchParams.get("tb_reverse"))!=null?h:"",ae:(p=e.searchParams.get("ae"))!=null?p:"",z:(E=e.searchParams.get("z"))!=null?E:"",var:(T=e.searchParams.get("var"))!=null?T:"",var_1:(P=e.searchParams.get("var_1"))!=null?P:"",var_2:(y=e.searchParams.get("var_2"))!=null?y:"",var_3:(N=e.searchParams.get("var_3"))!=null?N:"",b:(w=e.searchParams.get("b"))!=null?w:"",campaignid:(R=e.searchParams.get("campaignid"))!=null?R:"",abtest:(f=e.searchParams.get("abtest"))!=null?f:"",rhd:(O=e.searchParams.get("rhd"))!=null?O:"1",s:(D=e.searchParams.get("s"))!=null?D:"",ymid:(S=e.searchParams.get("ymid"))!=null?S:"",wua:(x=e.searchParams.get("wua"))!=null?x:"",use_full_list_or_browsers:(z=e.searchParams.get("use_full_list_or_browsers"))!=null?z:"",cid:(C=e.searchParams.get("cid"))!=null?C:"",geo:(Y=e.searchParams.get("geo"))!=null?Y:""};var k={start:"start",ageExit:"age_exit",mainExit:"main_exit",push:"push",autoexit:"autoexit",back:"back",reverse:"reverse",tabUnderClick:"tab_under_click",error:"error",unhandledRejection:"unhandled_rejection",template_hash_ready:"template_hash_ready"},B=g(),q=t=>{let r;(a=>a[a.BAD_REQUEST=400]="BAD_REQUEST")(r||(r={}));let s="https://wuytl.com",n=new URL(`${s}/sync-metrics`);d({url:n,data:t}).catch(o=>{o.status!=400&&setTimeout(()=>{d({url:n,data:t}).catch(()=>{console.error(`Metrics sync failed: ${t}`)})},100)})},j=()=>i.abtest?i.abtest:APP_CONFIG.abtest?String(APP_CONFIG.abtest):void 0,I=({event:t,exitZoneId:r,errorMessage:s,errorSubType:n,errorType:o})=>{var l,u,m;let a=(l=document.querySelector("html"))==null?void 0:l.dataset,c=(a==null?void 0:a.landingName)||"",_=(a==null?void 0:a.version)||"",F=(a==null?void 0:a.env)||"",U=window.location.host,$=[{app:"landings-constructor",event:k[t]||t,landing_name:c,build_version:_,landing_domain:U,landing_url:window.location.href,exit_zone_id:r?Number(r):void 0,template_hash:(u=window.templateHash)!=null?u:"",request_var:i.var_3,source_zone_id:isNaN(Number(i.var_2))?null:Number(i.var_2),sub_id:i.var_1,landing_load_date_time:B,error_message:s!=null?s:"",ab2r:j(),error_sub_type:n,error_type:o,env:F}];((m=APP_CONFIG.isAnalyticEnabled)!=null?m:!0)&&q($)};window.syncMetric=I;I({event:"start"});})();</script>
+    <script>"use strict";(()=>{var m=(o=>(o.CUSTOM="CUSTOM",o.JS="JS",o))(m||{}),y=(n=>(n.FetchPlatformVersion="FetchPlatformVersion",n.GetIntlDateTimeFormat="GetIntlDateTimeFormat",n.GetTranslations="GetTranslations",n.PushStateToHistory="PushStateToHistory",n.Reverse="Reverse",n.TemplateHash="TemplateHash",n))(y||{}),l=(r=>(r.Error="Error",r.RangeError="RangeError",r.ReferenceError="ReferenceError",r.SecurityError="SecurityError",r.SyntaxError="SyntaxError",r.TypeError="TypeError",r.Unknown="Unknown",r))(l||{}),d=(o=>(o.rejectionhandled="rejectionhandled",o.unhandledrejection="unhandledrejection",o))(d||{});const p=()=>{const s=window.syncMetric;if(!s){console.log("Sync metric is not initialized");return}const u=e=>{if(e.filename.includes("extension"))return;const a=`errorMessage: ${e.message}, lineNumber: ${e.lineno}, columnNumber: ${e.colno}, file: ${e.filename}`,t=e.error.name&&Object.values(l).includes(e.error.name)?e.error.name:"Unknown";s({event:"error",errorMessage:a,errorSubType:t,errorType:"JS"})},o=e=>{var r,i,c;if(typeof e.reason=="object"&&((i=(r=e.reason)==null?void 0:r.stack)!=null&&i.includes("extension")))return;const a=typeof e.reason=="object"&&((c=e.reason)!=null&&c.message)?e.reason.message:JSON.stringify(e.reason),t=e.type,n=Object.values(d).includes(t)?t:"Unknown";s({event:"unhandledRejection",errorMessage:a,errorSubType:n,errorType:"JS"})};window.addEventListener("error",u),window.addEventListener("unhandledrejection",o)};p();})();</script>
+    <script src="survey.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title data-translate="notification_participate_to_win">Participate to win the prize</title>
+    <meta content="Share your feedback through our survey and stand a chance to win exciting rewards." name="description">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon//favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <script defer src="./assets/scripts/common.js"></script>
+    <!-- UNCOMMENT SCRIPTS BELLOW AND COMMENT LINE ABOVE, IF YOU WANT TO CUSTOMIZE FEATURES-->
+    <!--
+        <script type="module" defer src="./assets/scripts/autoexit.js"></script>
+        <script type="module" defer src="./assets/scripts/pushScript.js"></script>
+        <script type="module" defer src="./assets/scripts/reverse.js"></script>
+        <script type="module" defer src="./assets/scripts/generateComments.js"></script>
+        <script type="module" defer src="./assets/scripts/main.js"></script>
+        <script type="module" defer src="./assets/scripts/setDate.js"></script>
+        <script type="module" defer src="./assets/scripts/setPrizeImg.js"></script>
+        <script type="module" defer src="./assets/scripts/translateElements.js"></script>
+    -->
+</head>
+
+<body class="style_alt">
+    <div class="main">
+        <section class="content">
+            <div class="content__wrapper">
+                <div class="header">
+                    <p class="header__text" data-translate="congratulations_exclamation_mark">Congratulations!</p>
+                    <p class="header__text">
+                        <!-- Date will be changed with javascript -->
+                        <span data-translate="survey_promotion">Survey Promotion –</span> <span class="header__date">some date</span>
+                    </p>
+                </div>
+
+                <div class="survey">
+                    <!-- Date will be changed with javascript -->
+                    <p class="survey__date">some date</p>
+                    <p class="survey__title" data-translate="congratulations_exclamation_mark">Congratulations!</p>
+                    <p class="survey__text" data-translate="this_is_your_lucky_day">This is your lucky day!</p>
+                    <p class="survey__text" data-translate="in_this_day_200_users_invited_to_take_a_short_survey">
+                        This {day}, 200 users are invited to take a short survey and discover a
+                        personalized offer — find out what suits you!
+                    </p>
+
+                    <div class="survey-container">
+                        <!-- SURVEY LAYOUT WILL BE INJECTED HERE FROM JAVASCRIPT BASED ON YOUR "survey.js" FILE -->
+                    </div>
+                </div>
+
+                <div class="wheel">
+                    <div class="wheel__wrapper">
+                        <ul class="wheel__list">
+                            <li style="background-color:#d66113;transform:rotate(calc(360deg / 6 * 0));" class="wheel__element">
+                                <img src="./assets/images/prizes/cash_wheel.webp" width="251" height="325" alt="" class="wheel__img" />
+                            </li>
+                            <li style="background-color:#c34135;transform:rotate(calc(360deg / 6 * 1));" class="wheel__element">
+                                <div class="wheel__text-cont">
+                                    <h3 style="color:#c34135;" class="wheel__text">LOSS</h3>
+                                </div>
+                            </li>
+                            <li style="background-color:#26a68d;transform:rotate(calc(360deg / 6 * 2));" class="wheel__element">
+                                <img src="./assets/images/prizes/mystery_box.webp" width="251" height="325" style="transform:scale(1) translate(-8px) rotate(-100deg)" alt="" class="wheel__img main-prize" />
+                            </li>
+                            <li style="background-color:#398ac0;transform:rotate(calc(360deg / 6 * 3));" class="wheel__element">
+                                <div class="wheel__text-cont">
+                                    <h3 style="color:#398ac0;" class="wheel__text">200 points</h3>
+                                </div>
+                            </li>
+                            <li style="background-color:#405669;transform:rotate(calc(360deg / 6 * 4));" class="wheel__element">
+                                <img src="./assets/images/prizes/mystery_box.webp" width="182" height="370" alt="" class="wheel__img" />
+                            </li>
+                            <li style="background-color:#f3a21d;transform:rotate(calc(360deg / 6 * 5));" class="wheel__element">
+                                <div class="wheel__text-cont">
+                                    <h3 style="color:#f3a21d;" class="wheel__text">LOSS</h3>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <img class="wheel__spin" src="./assets/images/spin_button.webp" />
+                </div>
+        </section>
+
+        <section class="comments">
+            <div class="content__wrapper">
+                <div class="comments__item">
+                    <div class="comments__header">
+                        <div class="comments__count">
+                            <span data-translate="comments_text">Comments</span>
+                            <span class="count">13</span>
+                        </div>
+                        <div class="comments__sort">
+                            <span class="sort__text" data-translate="sort_by">
+                                Sort by: Top
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="comments__body">
+                        <!-- COMMENTS LAYOUT WILL BE INJECTED HERE FROM JAVASCRIPT USING TEMPLATE BELLOW -->
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="footer">
+            <div class="footer__content__wrapper">
+                <div class="footer__links">
+                    <div class="copyright" data-translate="copyright">
+                        © Copyright 2025
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="confetti"></div>
+
+    </div>
+
+    <script>"use strict";(()=>{const c=typeof window<"u"&&(window.isSecureContext||window.location.protocol==="https:"||window.location.hostname==="localhost");function l(e){return new Promise((n,t)=>{try{if(!c)return t("this feature is available only in secure contexts (HTTPS)");if(!(crypto!=null&&crypto.subtle.digest))return t("crypto.subtle.digest is not available");const r=new TextEncoder;crypto.subtle.digest("SHA-256",r.encode(e)).then(s=>{const i=Array.from(new Uint8Array(s)).map(a=>a.toString(16).padStart(2,"0")).join("");n(i)}).catch(t)}catch(r){t(r)}})}function d(e){let n=e;return n=n.replace(/<base.*?>/gm,""),n=n.replace(/var\s+APP_CONFIG\s*=\s*\{[^}]*\};*/gm,""),n=n.replace(/[\r\n]/gm,""),n.trim()}function o(e){const n=e instanceof Error?e.message:JSON.stringify(e);window.syncMetric&&window.syncMetric({event:"error",errorMessage:n,errorType:"CUSTOM",errorSubType:"TemplateHash"})}const u=d(document.documentElement.innerHTML);window.templateHash=null;try{document.addEventListener("DOMContentLoaded",()=>{l(JSON.stringify([u])).then(e=>{var n;window.templateHash=e,(n=window.syncMetric)==null||n.call(window,{event:"template_hash_ready"})}).catch(e=>{o(e)})})}catch(e){o(e)}})();</script>
+    </body>
+
+<div id="modal-first">
+    <div class="overlay">
+        <div class="modal modal-first">
+            <p class="modal-first__title" data-translate="congratulations_you_have_been_chosen">Congratulations! You have been chosen!</p>
+            <button class="modal__close">×</button>
+            <img class="modal-first__img main-prize" src="./assets/images/prizes/mystery_box.webp" />
+
+            <p class="modal-first__data"><span class="modal-first__desc" data-translate="ip">IP:</span> 127.0.0.X</p>
+            <p class="modal-first__data"><span class="modal-first__desc" data-translate="device">Device:</span> macOS</p>
+            <p class="modal-first__data"><span class="modal-first__desc" data-translate="location">Location:</span> <span data-translate="your_city">your city</span></p>
+
+            <p class="modal-first__text" data-translate="one_of_200_lucky_people_invited">You are one of 200 lucky people invited to complete a short survey and have a chance
+                to receive a prize!</p>
+
+            <button class="modal-first__btn modal__action-btn" type="button" data-translate="continue">CONTINUE</button>
+        </div>
+    </div>
+</div>
+
+<div id="modal-try">
+    <div class="overlay">
+        <div class="modal modal-text">
+            <button class="modal__close">×</button>
+            <p class="modal-text__text" data-translate="try_again">Try again</p>
+
+            <button class="modal-text__btn modal__action-btn" data-translate="ok">OK</button>
+        </div>
+    </div>
+</div>
+
+
+<div id="modal-congrats">
+    <div class="overlay">
+        <div class="modal modal-text">
+            <button class="modal__close">×</button>
+            <p class="modal-text__title" data-translate="congratulations">Congratulations</p>
+            <p class="modal-text__text" data-translate="personalized_offer_is_now_waiting_for_you">A personalized offer is now waiting for you!</p>
+            <p class="modal-text__text" data-translate="just_press_continue">Just press CONTINUE</p>
+
+            <button class="modal-text__btn modal__action-btn" data-translate="continue">CONTINUE</button>
+        </div>
+    </div>
+</div>
+
+<!-- THIS ELEMENT IS USED AS TEMPLATE FOR COMMENTS  -->
+<template id="comment">
+    <div class="comment__card">
+        <div class="comment__header">
+            <img src="./assets/images/woman/f_1.webp" alt="avatar" class="avatar" />
+            <div class="user-info">
+                <span class="username">Username</span>
+                <div class="comment__text">Text</div>
+            </div>
+        </div>
+        <span class="time__ago"> Some time ago </span>
+        <div class="comment__footer">
+            <span class="like__count"> 999 likes </span>
+            <span class="reply"> Answer </span>
+        </div>
+    </div>
+</template>
+
+<!-- THIS ELEMENT IS USED AS TEMPLATE FOR SURVEY STEPS  -->
+<template id="step">
+    <div class="step">
+        <div class="step__body">
+            <p class="step__question">Question</p>
+        </div>
+        <div class="step__answers">
+            <!-- ANSWERS -->
+        </div>
+    </div>
+</template>
+
+<!-- THIS ELEMENT IS USED AS TEMPLATE FOR SURVEY ANSWERS  -->
+<template id="button">
+    <button class="btn" href="#">
+        yes
+    </button>
+</template>
+
+</html>
